@@ -1,0 +1,64 @@
+# Basileous Light — Alacritty theme
+# https://basileous.com
+
+[colors.primary]
+background = "#f8f3f3"
+foreground = "#1c1415"
+dim_foreground = "#6f6466"
+bright_foreground = "#000000"
+
+[colors.cursor]
+cursor = "#d6234a"
+text = "#f8f3f3"
+
+[colors.vi_mode_cursor]
+cursor = "#7c4ddb"
+text = "#f8f3f3"
+
+[colors.selection]
+background = "#f2d0d6"
+text = "#1c1415"
+
+[colors.search.matches]
+background = "#946500"
+foreground = "#f8f3f3"
+
+[colors.search.focused_match]
+background = "#d6234a"
+foreground = "#f8f3f3"
+
+[colors.hints.start]
+background = "#946500"
+foreground = "#f8f3f3"
+
+[colors.hints.end]
+background = "#6f6466"
+foreground = "#f8f3f3"
+
+[colors.footer_bar]
+background = "#e5dbdc"
+foreground = "#1c1415"
+
+[colors.line_indicator]
+background = "#e5dbdc"
+foreground = "#6f6466"
+
+[colors.normal]
+black = "#1c1415"
+red = "#d6234a"
+green = "#3f7d08"
+yellow = "#946500"
+blue = "#1c66cc"
+magenta = "#c2288a"
+cyan = "#087a75"
+white = "#6f6466"
+
+[colors.bright]
+black = "#6f6466"
+red = "#b01a3c"
+green = "#336806"
+yellow = "#7a5300"
+blue = "#7c4ddb"
+magenta = "#a01f72"
+cyan = "#066461"
+white = "#3d3133"
